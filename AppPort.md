@@ -9,3 +9,5 @@ http://localhost:26543/storage/emulated/0/
 http://yehRcZSVDyFBgg6:DBzJwZto42jAw70@localhost:21423/storage/emulated/0/
 * QuickEdit Text Editor by Rhythm Software.   
 http://localhost:2435/storage/emulated/0/
+* Spck Editor by Leaf Stack Studio
+http://localhost:7700/
