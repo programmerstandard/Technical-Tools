@@ -1,8 +1,16 @@
 ## GBoard Keyboard Symbols
 
-Keyboard|Popup Key|
+QWERTY English (Australia) Keyboard|Popup Key|
 ---|---|
 q|`%`|
 w|`\`|
-e|`\|`|
+e|`\|`,`ē`,`ê`|
+r|`=`|
+t|`[`|
+y|`]`|
+u|`<`|
+i|`>`|
+o|`{`|
+p|`}`|
 
+p|
