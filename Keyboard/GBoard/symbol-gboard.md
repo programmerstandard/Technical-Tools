@@ -3,6 +3,6 @@
 Keyboard|Popup Key|
 ---|---|
 q|%|
-w|\|
+w|\\|
 e|\||
 
