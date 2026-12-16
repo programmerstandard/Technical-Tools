@@ -5,3 +5,4 @@
 * Microsoft SwiftKey
 * Unexpected Keyboard 
 * Unicode Keyboard
+* \*Yandex Keyboard\*
